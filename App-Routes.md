@@ -14,8 +14,8 @@
 * `GET  /item/brand` --> get a specific brand of items
 
 ## 3. /payment
-*`GET /payment` --> get users payment info
-*`POST /payment` --> update users payment info
+* `GET /payment` --> get users payment info
+* `POST /payment` --> update users payment info
 
 # Frontend Routes
 
