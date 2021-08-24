@@ -6,7 +6,7 @@
 |`full_name`|string(50)|not null|
 |`hashed_password`|string.binary|not null|
 |`email`|string(100)|not null, unique, indexed|
-|`payment.id`|integer| references: payment.id|
+|`transaction_id`|integer| references: transaction.id|
 |`address`|string(255)|not null|
 |`city`|string(255)|not null|
 |`state`|string(255)|not null|
