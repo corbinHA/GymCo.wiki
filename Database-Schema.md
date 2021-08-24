@@ -19,7 +19,7 @@
 |`item_id`|integer|not null, references: item.id|
 |`user_id`|integer|not null, references: user.id|
 |`amount`|integer|not null|
-|`price`|numeric|not null|
+|`price`|numeric()|not null|
 |`buy/return`|boolean|not null|
 
 ## Item
@@ -31,8 +31,8 @@
 |`picture`|string(255)|not null|
 |`size`|string(50)|not null|
 |`color`|string(50)|not null|
-|`price`|numeric|not null|
-|`stock`|numeric|not null|
+|`price`|numeric(10, 0)|not null|
+|`stock`|numeric(5, 0)|not null|
 
 ## Brand
 
@@ -51,7 +51,7 @@
 |`card_number`|numeric(16, 0)|not null|
 |`card_security_number`|numeric(16, 0)|not null|
 |`exp_date`|numeric(6, 0)|not null|
-|`full_name`|string(255)|not null|
+|`name_on_card`|string(255)|not null|
 
 
 ## Payment Address
@@ -60,7 +60,7 @@
 |---|---|---|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, references: user.id|
-|`payment.id`|integer|not null|
+|`payment_id`|integer|not null, references: payment.id|
 |`address`|string(255)|not null|
 |`city`|string(255)|not null|
 |`state`|string(255)|not null|
